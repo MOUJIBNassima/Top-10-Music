@@ -1,0 +1,13 @@
+{
+  "name": "top10-music",
+  "version": "2.0.0",
+  "description": "Application Top 10 Music avec Apple RSS, Deezer et un classement local.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

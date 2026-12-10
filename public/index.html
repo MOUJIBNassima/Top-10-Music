@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Découvrez le Top 10 musical depuis Apple Music, Deezer ou le classement local.">
+  <title>Top 10 Music</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/js/api.js" defer></script>
+  <script src="/js/musicView.js" defer></script>
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <main class="app-card">
+    <header class="header">
+      <div class="logo" aria-hidden="true">♫</div>
+      <p class="eyebrow">MUSIC CHARTS</p>
+      <h1>Top 10 Music</h1>
+      <p class="subtitle">Les titres à écouter en ce moment.</p>
+    </header>
+
+    <section class="controls" aria-label="Choix de la source musicale">
+      <label for="provider">Source du classement</label>
+      <select id="provider">
+        <option value="apple">Apple Music (RSS)</option>
+        <option value="deezer">Deezer</option>
+        <option value="local">Classement local (simulation)</option>
+      </select>
+    </section>
+
+    <p id="message" class="message" role="status" aria-live="polite"></p>
+
+    <section aria-labelledby="list-title">
+      <div class="list-heading">
+        <h2 id="list-title">Classement des chansons</h2>
+        <span id="count" class="count">10 titres</span>
+      </div>
+      <ol id="liste" class="music-list"></ol>
+    </section>
+
+    <footer>Projet de virtualisation · Top 10 Music</footer>
+  </main>
+</body>
+</html>
